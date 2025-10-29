@@ -1,0 +1,191 @@
+@font-face {
+    font-family: font;
+    src: url(Cocogoose-Pro-Darkmode-trial.ttf);
+}
+@font-face {
+    font-family: fon;
+    src: url(Cocogoose-Pro-Semilight-trial.ttf);
+}
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background-color: rgb(242, 208, 255); 
+    color: rgb(235, 187, 254); 
+}
+header {
+    background-color: #7c027c; 
+    padding: 20px;
+    text-align: center;
+    border: solid 2px black;
+    width: 950px;
+    margin: auto;
+    border-radius: 25px;
+    box-shadow: 0px 1px 131px -2px rgba(110,0,154,0.75);
+    -webkit-box-shadow:0px 1px 131px -2px rgba(110,0,154,0.75);
+    -moz-box-shadow: 0px 1px 131px -2px rgba(110,0,154,0.75);
+}
+
+header h1 {
+    font-family: fon;
+    font-size: 75px;
+    color: #ffffff; 
+    margin:auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #00FFFF; 
+    font-size: 18px;
+}
+
+.banner {
+    background-image: url('https://via.placeholder.com/1200x400'); 
+    height: 150px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:  #ffffff; 
+    font-size: 36px;
+    text-align: center;
+}
+.banner h2{
+    font-family: font;
+    font-size: 50px;
+}
+.services {
+    background-color: #801ccd; 
+    padding: 40px;
+    line-height: 1.1; 
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    width: 1100px;
+    border-radius: 25px;
+}
+.services h2{
+    font-family: font;
+    text-align: center;
+    margin: auto;
+}
+.services p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-family: font;
+    text-align: center;
+}
+.team {
+    background-color: #9e00bd; 
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    width: 1300px;
+    border-radius: 20px ;
+    box-shadow: 0px 1px 131px -2px rgba(110,0,154,0.75);
+    -webkit-box-shadow:0px 1px 131px -2px rgba(110,0,154,0.75);
+    -moz-box-shadow: 0px 1px 131px -2px rgba(110,0,154,0.75);
+}
+
+.team div {
+    text-align: center;
+}
+
+.team img {
+    width: 250px;
+    height: 300px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+}
+
+.team p {
+    font-family: fon;
+    font-size: 35px;
+    color: #FFFFFF;
+    margin: 5px;
+}
+
+.contact {
+    background-color: #8A2BE2; 
+    padding: 20px;
+    color: #ffffff; 
+    width: 1200px;
+    margin: auto;
+    border-radius: 25px;
+}
+.contact h2{
+    text-align: center;
+    font-family: font;
+    font-size: 35px;
+    padding-bottom: 10px;
+}
+.contact input, .contact textarea {
+    display: flex;
+    width: 80%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 3px solid rgb(152, 0, 217);
+    margin: auto; 
+    gap: 5px;
+    text-align: center;
+    font-size: 15px;
+    font-family: fon;
+}
+.contact input{
+    margin: 10px;
+}
+.contact button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    background-color: purple;
+    font-size: 20px;
+    font-family: font;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: #6e009a; 
+    text-align: center;
+    padding: 20px;
+    font-family: "Comic Sans MS", cursive;
+    display: flex;
+    justify-content: center;
+    width: 1700px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0px 1px 131px -2px rgba(110,0,154,0.75);
+    -webkit-box-shadow:0px 1px 131px -2px rgba(110,0,154,0.75);
+    -moz-box-shadow: 0px 1px 131px -2px rgba(110,0,154,0.75);
+}
+footer p{
+    font-family: fon;
+    font-size: 20px;
+}
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 5px;
+    font-family: fon;
+}
+.contact input{
+    display: block;
+    margin: 0 auto;
+    height: 30px;
+}
+nav a{
+    font-family: fon;
+    font-size: 20px;
+    color: rgb(239, 200, 255);
+}
